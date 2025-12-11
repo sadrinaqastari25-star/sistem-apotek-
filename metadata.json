@@ -1,0 +1,5 @@
+{
+  "name": "Sistem Apotek Dinamis",
+  "description": "Aplikasi manajemen apotek modern dengan simulasi alur gudang, admin, dan manajer menggunakan React dan TypeScript.",
+  "requestFramePermissions": []
+}
